@@ -1,0 +1,15 @@
+# Core dependencies for multi_inference.py
+boto3>=1.26.0
+pandas>=1.5.0
+
+# Additional common dependencies for AWS ML projects
+numpy>=1.21.0
+scikit-learn>=1.1.0
+
+# For potential data processing needs
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# AWS SDK and utilities
+awscli>=2.0.0
+sagemaker>=2.100.0
